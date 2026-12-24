@@ -1,0 +1,22 @@
+{
+  "name": "matrix-obj-c-plugin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Objective-C and Objective-C++ for Matrix, with clangd.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "zip": "node scripts/build.mjs && node scripts/zip.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "oxlint",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^26.0.0",
+    "esbuild": "^0.28.2",
+    "oxlint": "^1.98.0",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}
